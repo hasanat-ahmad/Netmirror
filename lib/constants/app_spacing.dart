@@ -93,6 +93,7 @@ abstract final class AppSpacing {
   static const double logoSizeSmall = 24;
   static const double logoSizeMedium = 40;
   static const double logoSizeLarge = 80;
+  static const double logoSizeExtraLarge = 100;
 
   // Elevation
   static const double elevationLow = 2;

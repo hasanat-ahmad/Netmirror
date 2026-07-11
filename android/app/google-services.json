@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "735558756665",
+    "project_id": "netmirror-360c2",
+    "storage_bucket": "netmirror-360c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735558756665:android:acb6c322c06022c62920e8",
+        "android_client_info": {
+          "package_name": "com.example.netmirror"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqJNiUKx2l1qpgjuveD1xHtAEHdZg9yQs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

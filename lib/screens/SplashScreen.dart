@@ -20,10 +20,10 @@ class _SplashscreenState extends State<Splashscreen> {
             Container(
               decoration: BoxDecoration(
                 color: AppColors.netflixRed,
-                borderRadius: AppSpacing.borderRadiusLg,
+                borderRadius: AppSpacing.borderRadiusSm,
               ),
-              width: AppSpacing.logoSizeLarge,
-              height: AppSpacing.logoSizeLarge,
+              width: AppSpacing.logoSizeExtraLarge,
+              height: AppSpacing.logoSizeExtraLarge,
               padding: const EdgeInsets.all(AppSpacing.lg),
               child: Image(
                 image: const NetworkImage(

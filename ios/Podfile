@@ -1,8 +1,11 @@
 # Uncomment this line to define a global platform for your project
-# platform :ios, '13.0'
+platform :ios, '15.0'
 
 # CocoaPods analytics sends network stats synchronously affecting flutter build latency.
 ENV['COCOAPODS_DISABLE_STATS'] = 'true'
+
+# Disable Podfile lock warnings
+ENV['COCOAPODS_DISABLE_LOCK_WARNING'] = 'true'
 
 project 'Runner', {
   'Debug' => :debug,
@@ -39,5 +42,13 @@ end
 post_install do |installer|
   installer.pods_project.targets.each do |target|
     flutter_additional_ios_build_settings(target)
+    # Optimize pod installation speed
+    target.build_configurations.each do |config|
+      config.build_settings['GCC_OPTIMIZATION_LEVEL'] = '0'
+    end
   end
+  
+  # Workaround for CocoaPods issue
+  system("mkdir -p #{File.expand_path(File.join(File.dirname(__FILE__), 'Pods/Headers'))} && " \
+         "rm -rf #{File.expand_path(File.join(File.dirname(__FILE__), 'Pods/Target Support Files/Pods-Runner/Pods-Runner.modulemap'))}")
 end
